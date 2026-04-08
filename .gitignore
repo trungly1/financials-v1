@@ -1,0 +1,7 @@
+.env
+.venv/
+financials/
+financials_v2/
+__pycache__/
+*.pyc
+error_log.txt

@@ -1,0 +1,28 @@
+V2 - Empty sales days:
+  sales-daily_2026-03-10.json: sales=[], dataComplete=true
+  sales-daily_2026-03-11.json: sales=[], dataComplete=true
+  sales-daily_2026-03-29.json: sales=[], dataComplete=true
+
+V2 - Non-empty sales days:
+  sales-daily_2026-03-09.json: sales count=17, dataComplete=true
+  sales-daily_2026-03-12.json: sales count=54, dataComplete=true
+  sales-daily_2026-03-13.json: sales count=26, dataComplete=true
+  sales-daily_2026-03-14.json: sales count=26, dataComplete=true
+  sales-daily_2026-03-15.json: sales count=26, dataComplete=true
+  sales-daily_2026-03-16.json: sales count=41, dataComplete=false
+  sales-daily_2026-03-17.json: sales count=101, dataComplete=true
+  sales-daily_2026-03-18.json: sales count=183, dataComplete=true
+  sales-daily_2026-03-19.json: sales count=266, dataComplete=true
+  sales-daily_2026-03-20.json: sales count=321, dataComplete=true
+  sales-daily_2026-03-21.json: sales count=255, dataComplete=true
+  sales-daily_2026-03-22.json: sales count=2, dataComplete=true
+  sales-daily_2026-03-23.json: sales count=257, dataComplete=true
+  sales-daily_2026-03-24.json: sales count=272, dataComplete=true
+  sales-daily_2026-03-25.json: sales count=162, dataComplete=true
+  sales-daily_2026-03-26.json: sales count=193, dataComplete=true
+  sales-daily_2026-03-27.json: sales count=225, dataComplete=true
+  sales-daily_2026-03-28.json: sales count=269, dataComplete=false
+  sales-daily_2026-03-30.json: sales count=132, dataComplete=true
+  sales-daily_2026-03-31.json: sales count=160, dataComplete=true
+  sales-daily_2026-04-01.json: sales count=173, dataComplete=true
+  sales-daily_2026-04-02.json: sales count=234, dataComplete=true

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>V1 vs V2 Comparison</title>
+<style>
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; margin: 2rem; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; font-family: 'SF Mono', Consolas, monospace; }
+th { padding: 8px 10px; text-align: left; border-bottom: 2px solid #444; font-weight: 600; }
+td { padding: 6px 10px; border-bottom: 1px solid #ddd; }
+.mismatch { background: #fef3cd; }
+.bad { color: #a32d2d; font-weight: 600; }
+.ok { color: #639922; }
+</style>
+</head>
+<body>
+<h2>V1 vs V2 daily financials comparison</h2>
+<table>
+<thead>
+<tr>
+  <th>Date</th>
+  <th>V1 sales</th><th>V1 dataComplete</th>
+  <th>V2 sales</th><th>V2 dataComplete</th>
+  <th>Match</th>
+</tr>
+</thead>
+<tbody>
+<tr class="mismatch"><td><strong>2026-03-09</strong></td><td class="bad">0</td><td>True</td><td class="bad">17</td><td>True</td><td><span class="bad">&#10007;</span></td></tr>
+<tr><td><strong>2026-03-10</strong></td><td>0</td><td>True</td><td>0</td><td>True</td><td><span class="ok">&#10003;</span></td></tr>
+<tr><td><strong>2026-03-11</strong></td><td>0</td><td>True</td><td>0</td><td>True</td><td><span class="ok">&#10003;</span></td></tr>
+<tr class="mismatch"><td><strong>2026-03-12</strong></td><td class="bad">0</td><td>True</td><td class="bad">54</td><td>True</td><td><span class="bad">&#10007;</span></td></tr>
+<tr class="mismatch"><td><strong>2026-03-13</strong></td><td class="bad">0</td><td>True</td><td class="bad">26</td><td>True</td><td><span class="bad">&#10007;</span></td></tr>
+<tr class="mismatch"><td><strong>2026-03-14</strong></td><td class="bad">0</td><td>True</td><td class="bad">26</td><td>True</td><td><span class="bad">&#10007;</span></td></tr>
+<tr class="mismatch"><td><strong>2026-03-15</strong></td><td class="bad">0</td><td>True</td><td class="bad">26</td><td>True</td><td><span class="bad">&#10007;</span></td></tr>
+<tr class="mismatch"><td><strong>2026-03-16</strong></td><td class="bad">3</td><td class="bad">True</td><td class="bad">41</td><td class="bad">False</td><td><span class="bad">&#10007;</span></td></tr>
+<tr class="mismatch"><td><strong>2026-03-17</strong></td><td class="bad">126</td><td>True</td><td class="bad">101</td><td>True</td><td><span class="bad">&#10007;</span></td></tr>
+<tr><td><strong>2026-03-18</strong></td><td>183</td><td>True</td><td>183</td><td>True</td><td><span class="ok">&#10003;</span></td></tr>
+<tr><td><strong>2026-03-19</strong></td><td>266</td><td>True</td><td>266</td><td>True</td><td><span class="ok">&#10003;</span></td></tr>
+<tr><td><strong>2026-03-20</strong></td><td>321</td><td>True</td><td>321</td><td>True</td><td><span class="ok">&#10003;</span></td></tr>
+<tr><td><strong>2026-03-21</strong></td><td>255</td><td>True</td><td>255</td><td>True</td><td><span class="ok">&#10003;</span></td></tr>
+<tr><td><strong>2026-03-22</strong></td><td>2</td><td>True</td><td>2</td><td>True</td><td><span class="ok">&#10003;</span></td></tr>
+<tr><td><strong>2026-03-23</strong></td><td>257</td><td>True</td><td>257</td><td>True</td><td><span class="ok">&#10003;</span></td></tr>
+<tr><td><strong>2026-03-24</strong></td><td>272</td><td>True</td><td>272</td><td>True</td><td><span class="ok">&#10003;</span></td></tr>
+<tr><td><strong>2026-03-25</strong></td><td>162</td><td>True</td><td>162</td><td>True</td><td><span class="ok">&#10003;</span></td></tr>
+<tr><td><strong>2026-03-26</strong></td><td>193</td><td>True</td><td>193</td><td>True</td><td><span class="ok">&#10003;</span></td></tr>
+<tr><td><strong>2026-03-27</strong></td><td>225</td><td>True</td><td>225</td><td>True</td><td><span class="ok">&#10003;</span></td></tr>
+<tr class="mismatch"><td><strong>2026-03-28</strong></td><td>269</td><td class="bad">True</td><td>269</td><td class="bad">False</td><td><span class="bad">&#10007;</span></td></tr>
+<tr><td><strong>2026-03-29</strong></td><td>0</td><td>True</td><td>0</td><td>True</td><td><span class="ok">&#10003;</span></td></tr>
+<tr><td><strong>2026-03-30</strong></td><td>132</td><td>True</td><td>132</td><td>True</td><td><span class="ok">&#10003;</span></td></tr>
+<tr><td><strong>2026-03-31</strong></td><td>160</td><td>True</td><td>160</td><td>True</td><td><span class="ok">&#10003;</span></td></tr>
+<tr><td><strong>2026-04-01</strong></td><td>173</td><td>True</td><td>173</td><td>True</td><td><span class="ok">&#10003;</span></td></tr>
+<tr><td><strong>2026-04-02</strong></td><td>234</td><td>True</td><td>234</td><td>True</td><td><span class="ok">&#10003;</span></td></tr>
+</tbody></table></body></html>
