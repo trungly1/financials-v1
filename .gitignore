@@ -5,3 +5,7 @@ financials_v2/
 __pycache__/
 *.pyc
 error_log.txt
+*.html
+*.txt
+!requirements.txt
+*.csv
